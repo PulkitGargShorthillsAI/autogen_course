@@ -7,3 +7,7 @@ google-genai
 google-generativeai
 openai
 tiktoken
+autogen-ext[http-tool]
+langchain-community
+streamlit
+arxiv
